@@ -1,7 +1,7 @@
 
-# MathForge — A Modern C++ Math Engine (Symbolic + Algebra + Linear Algebra)
+# SuperCalc — A Modern C++ Math Engine (Symbolic + Algebra + Linear Algebra)
 
-**MathForge** is a C++20 project that demonstrates strong OOP, clean architecture, and practical math features:
+**SuperCalc** is a C++20 project that demonstrates strong OOP, clean architecture, and practical math features:
 
 - 🧠 **Symbolic Expressions** with an AST hierarchy, Visitor-friendly APIs, evaluation, simplification, and differentiation.
 - ✏️ **Parser** for infix math (`+ - * / ^`, parentheses, symbols, numbers).
@@ -33,6 +33,3 @@ ctest
 - Polynomial GCD and factor-ish decomposition.
 - Solve linear system `Ax = b`, compute `det(A)` and `A^{-1}`.
 
----
-
-> Educational project. Not a production CAS. Clean, readable code you can discuss in interviews.
